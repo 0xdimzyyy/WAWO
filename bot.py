@@ -25,7 +25,7 @@ from telegram.ext import (
 )
 
 # ================= CONFIG =================
-BOT_TOKEN = "8213759051:AAEcKL97hPsqfVNAMh6mM4vldlAa_8bxWU0"
+BOT_TOKEN = ""
 DB_PATH = "bot.db"
 
 # ================= LOGGING =================
